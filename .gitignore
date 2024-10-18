@@ -2,9 +2,9 @@
 node_modules/
 
 # Environment variables
-.env
 
 # uploads
 uploads
 
 package-lock.json
+config.bat
